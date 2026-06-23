@@ -1,0 +1,9 @@
+{
+  "ID": "msg-001",
+  "From": { "Address": "auth@example.test" },
+  "To": [{ "Address": "user@example.test" }],
+  "Subject": "Your verification code",
+  "Text": "Your verification code is 123456. It expires in 10 minutes.",
+  "HTML": "<p>Your verification code is <strong>123456</strong>.</p>",
+  "Created": "2026-01-01T12:00:00Z"
+}

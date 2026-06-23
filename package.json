@@ -1,0 +1,36 @@
+{
+  "name": "mailpit-mcp",
+  "version": "0.1.0",
+  "description": "Model Context Protocol server and HTTP client for Mailpit local email testing",
+  "type": "module",
+  "license": "MIT",
+  "engines": {
+    "node": ">=20"
+  },
+  "exports": {
+    ".": "./src/index.mjs",
+    "./client": "./src/client.mjs"
+  },
+  "bin": {
+    "mailpit-mcp": "./src/index.mjs"
+  },
+  "scripts": {
+    "start": "node src/index.mjs",
+    "test": "node --test tests/**/*.test.mjs"
+  },
+  "keywords": [
+    "mailpit",
+    "mcp",
+    "email",
+    "testing",
+    "model-context-protocol"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/exabyteso/mailpit_mcp.git"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.29.0",
+    "zod": "^3.25.0"
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "messages": [
+    {
+      "ID": "msg-001",
+      "From": { "Address": "auth@example.test", "Name": "Auth" },
+      "To": [{ "Address": "user@example.test", "Name": "User" }],
+      "Subject": "Your verification code",
+      "Snippet": "Your verification code is 123456",
+      "Created": "2026-01-01T12:00:00Z"
+    }
+  ],
+  "total": 1
+}
